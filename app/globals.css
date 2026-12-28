@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@700&family=Hind+Siliguri:wght@400;600&display=swap');
+@import "tailwindcss";
+@source "../lib";
+@theme{--color-river:#0b4f4a;--color-paddy:#f2b705;--color-silt:#f4f7f5;--font-sans:'Hind Siliguri',sans-serif;--font-display:'Baloo Da 2',sans-serif}
+body{background:var(--color-silt);color:#17231f}
+h1,h2{font-family:var(--font-display);font-size:1.4rem}
+.field{width:100%;border:1px solid #b9cbc4;border-radius:8px;background:#fff;padding:.65rem}
+.btn{display:inline-block;border-radius:8px;background:var(--color-river);color:#fff;padding:.6rem 1rem;font-weight:600}
+.btn:disabled{opacity:.5}
+.alt{background:var(--color-paddy);color:#17231f}
+.card{display:block;background:#fff;border:1px solid #dbe5e1;border-radius:10px}
